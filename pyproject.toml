@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autotaskforge"
+version = "0.1.0"
+description = "AI-powered automated coding task generation pipeline"
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31", "typer>=0.12", "rich>=13.7"]
+
+[project.scripts]
+autotaskforge = "autotaskforge.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
